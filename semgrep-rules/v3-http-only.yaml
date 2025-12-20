@@ -1,0 +1,12 @@
+rules:
+  - id: custom-http-only-no-https-enforcement
+    languages: [javascript]
+    message: "Potential HTTP-only setup: app.listen() used and no HTTPS enforcement indicators found (no HSTS / no redirect)."
+    severity: WARNING
+    patterns:
+      - pattern: app.listen(...)
+      - pattern-not-regex: "Strict-Transport-Security"
+      - pattern-not-regex: "x-forwarded-proto"
+    paths:
+      include:
+        - src/server.js

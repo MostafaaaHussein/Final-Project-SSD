@@ -1,0 +1,13 @@
+rules:
+  - id: custom-missing-csp-setup
+    languages: [javascript]
+    message: "CSP missing: Content-Security-Policy is not set anywhere in server.js."
+    severity: WARNING
+    patterns:
+      - pattern: |
+          const $APP = express(...)
+      - pattern-not: |
+          res.setHeader("Content-Security-Policy", ...)
+    paths:
+      include:
+        - src/server.js

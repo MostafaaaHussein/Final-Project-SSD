@@ -1,0 +1,13 @@
+rules:
+  - id: custom-idor-user-controlled-id
+    languages: [javascript]
+    message: "Possible IDOR: user-controlled id used directly in data lookup (req.query.id / req.params.id)."
+    severity: ERROR
+    patterns:
+      - pattern-either:
+          - pattern: $MODEL.findByPk(req.query.id)
+          - pattern: $MODEL.findByPk(req.params.id)
+          - pattern: |
+              $MODEL.findOne({ where: { id: req.query.id } })
+          - pattern: |
+              $MODEL.findOne({ where: { id: req.params.id } })

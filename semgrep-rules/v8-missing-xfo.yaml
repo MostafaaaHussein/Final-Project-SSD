@@ -1,0 +1,14 @@
+rules:
+  - id: custom-missing-anti-clickjacking
+    languages: [javascript]
+    message: "Anti-clickjacking missing: X-Frame-Options is not set anywhere in server.js."
+    severity: WARNING
+    patterns:
+      - pattern: |
+          const $APP = express(...)
+      - pattern-not: |
+          res.setHeader("X-Frame-Options", ...)
+    paths:
+      include:
+        - src/server.js
+
