@@ -16,13 +16,13 @@
 
 ## 🎥 Project Video
 
-**🎬 Watch Project Demo:** [[Click Here for Video](https://drive.google.com/drive/folders/YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1VHEVxUZXoRomiyV9ZBQufElfJsQeDATb/view?usp=sharing))
+**🎬 Watch Project Demo:** [Click Here for Video](https://drive.google.com/file/d/1VHEVxUZXoRomiyV9ZBQufElfJsQeDATb/view?usp=sharing)
 
 ---
 
 ## 💾 Download Project Files
 
-**📥 Download Complete Source Code:** [Project-Files-Complete.zip]([https://drive.google.com/file/d/YOUR_ZIP_DOWNLOAD_LINK/view?usp=sharing](https://drive.google.com/drive/folders/1eMMZb38hqIKrEHIJArCNkQ57thUBm6YK?usp=sharing))
+**📥 Download Complete Source Code & Evidence:** [All Project Files Folder](https://drive.google.com/drive/folders/1eMMZb38hqIKrEHIJArCNkQ57thUBm6YK?usp=sharing)
 
 ---
 
