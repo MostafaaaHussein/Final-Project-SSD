@@ -1,5 +1,2 @@
-.env
-node_modules/
-app.log
-app_err.log
-db/
+!db/config.json
+!app.log
